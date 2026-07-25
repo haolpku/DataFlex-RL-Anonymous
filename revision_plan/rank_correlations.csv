@@ -1,0 +1,7 @@
+aggregation_vs_primary,n_methods,spearman_rho,kendall_tau
+macro_mean_12,13,0.9341,0.7949
+legacy_mean_6,13,-0.1044,-0.1026
+item_weighted_micro_12,13,0.9341,0.8462
+no_aime24,13,0.989,0.9487
+no_gpqa_diamond,13,0.8901,0.7436
+no_small_sets,13,0.989,0.9487

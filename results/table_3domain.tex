@@ -1,0 +1,41 @@
+\begin{tabular}{ll ccc}
+\toprule
+Model & Method & MATH & LOGIC & SCIENCE \\
+\midrule
+Qwen2.5-0.5B-Ins & ar & 23.4 & 15.2 & 17.6 \\
+ & baseline & 23.6 & 15.0 & 18.3 \\
+ & diffband & 24.1 & 15.0 & 15.6 \\
+ & difffilter & 23.6 & 14.0 & 16.6 \\
+ & gfpo & 23.1 & 14.7 & 17.1 \\
+ & maxvar & 23.6 & 15.2 & 17.5 \\
+ & per & 24.0 & 14.3 & 17.9 \\
+ & softmax & 23.3 & 14.8 & 17.4 \\
+ & topk & 23.7 & 14.7 & 18.4 \\
+\midrule
+Qwen2.5-7B-Ins & ar & 53.4 & 55.2 & 45.3 \\
+ & baseline & 53.1 & 55.6 & 51.7 \\
+ & diffband & 54.2 & 59.0 & 44.2 \\
+ & difffilter & 53.1 & 57.6 & 50.8 \\
+ & gfpo & 53.5 & 58.5 & 51.7 \\
+ & maxvar & 53.0 & 55.5 & 51.8 \\
+ & per & 53.0 & 54.2 & 51.7 \\
+ & softmax & 53.6 & 55.5 & 51.1 \\
+ & topk & 54.3 & 53.8 & 50.4 \\
+\midrule
+Qwen2.5-7B-base & baseline & 52.5 & 48.2 & 47.4 \\
+ & difffilter & 52.4 & 48.4 & 46.7 \\
+ & maxvar & 51.7 & 48.2 & 47.8 \\
+ & topk & 52.7 & 49.8 & 48.1 \\
+\midrule
+Qwen2.5-14B-base & baseline & 55.4 & 64.2 & 58.6 \\
+ & difffilter & 56.8 & 67.7 & 57.2 \\
+ & maxvar & 54.9 & 63.4 & 57.2 \\
+ & topk & 56.0 & 66.5 & 57.1 \\
+\midrule
+Llama-3.1-8B-base & baseline & 18.2 & 20.9 & 23.2 \\
+ & difffilter & 15.0 & 23.8 & 20.9 \\
+ & maxvar & 16.6 & 20.4 & 22.5 \\
+ & topk & 13.1 & 21.0 & 22.6 \\
+\midrule
+\bottomrule
+\end{tabular}

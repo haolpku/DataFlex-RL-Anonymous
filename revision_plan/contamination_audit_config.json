@@ -1,0 +1,21 @@
+{
+  "n_gram": 13,
+  "jaccard_threshold": 0.5,
+  "normalization": "lowercase + whitespace collapse + LaTeX spacing tokens (\\quad,\\!,\\,,\\ldots) removed",
+  "training_corpus": "data/multidomain_3/train.parquet",
+  "n_training_rows": 15000,
+  "eval_sets_and_sizes": {
+    "math500": 500,
+    "aime24": 30,
+    "olympiadbench": 675,
+    "minerva_math": 272,
+    "gsm8k": 1319,
+    "kk_hard": 200,
+    "bbh_logical_deduction": 750,
+    "bbh_tracking": 750,
+    "zebra_logic_mc": 500,
+    "gpqa_diamond": 198,
+    "mmlu_pro_chemistry": 500,
+    "mmlu_pro_physics": 500
+  }
+}

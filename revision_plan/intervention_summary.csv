@@ -1,0 +1,13 @@
+method,seed,score_mean_mean,score_mean_min,score_mean_max,score_mean_n,activity
+baseline,1,0.6622,0.4844,0.8219,300,no_kept_frac_logged
+baseline,2,0.6474,0.4688,0.7937,300,no_kept_frac_logged
+baseline,3,0.6552,0.4594,0.8281,300,no_kept_frac_logged
+difffilter,1,0.6621,0.4812,0.8219,300,active_strong
+difffilter,2,0.6533,0.4594,0.775,300,active_strong
+difffilter,3,0.6649,0.4656,0.8281,300,active_strong
+maxvar,1,0.6574,0.475,0.8062,300,active_moderate
+maxvar,2,0.6743,0.4688,0.8531,300,active_moderate
+maxvar,3,0.6444,0.4875,0.8219,300,active_moderate
+topk,1,0.6723,0.475,0.8594,300,active_moderate
+topk,2,0.6531,0.45,0.7906,300,active_moderate
+topk,3,0.65,0.4688,0.825,300,active_moderate

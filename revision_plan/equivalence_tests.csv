@@ -1,0 +1,4 @@
+method,n_seeds,mean_delta,sd_delta,ci95_lo,ci95_hi,ci_tost_lo,ci_tost_hi,equiv_margin,bonferroni_alpha,tost_passed,conclusion
+difffilter,12,1.1086,2.8169,-0.6812,2.8984,-0.8685,3.0856,1.0,0.01667,False,inconclusive
+maxvar,12,0.6239,2.5833,-1.0175,2.2653,-1.1892,2.437,1.0,0.01667,False,inconclusive
+topk,12,0.0398,3.1903,-1.9872,2.0669,-2.1993,2.279,1.0,0.01667,False,inconclusive

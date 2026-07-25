@@ -1,0 +1,45 @@
+{
+  "domain_balanced_12": {
+    "description": "average within {MATH, LOGIC, SCIENCE} first, then equal weight across 3 domains",
+    "role": "PRIMARY for the multi-seed extension and going forward",
+    "benchmarks": {
+      "MATH": [
+        "math500",
+        "aime24",
+        "olympiadbench",
+        "minerva_math",
+        "gsm8k"
+      ],
+      "LOGIC": [
+        "kk_hard",
+        "bbh_logical_deduction",
+        "bbh_tracking",
+        "zebra_logic_mc"
+      ],
+      "SCIENCE": [
+        "gpqa_diamond",
+        "mmlu_pro_chemistry",
+        "mmlu_pro_physics"
+      ]
+    }
+  },
+  "macro_mean_12": {
+    "description": "equal weight for each of 12 benchmarks"
+  },
+  "legacy_mean_6": {
+    "description": "equal weight over MATH-500/AIME24/Olympiad/Minerva/GSM8K/GPQA",
+    "role": "the pre-revision headline, kept as sensitivity"
+  },
+  "item_weighted_micro_12": {
+    "description": "sum of correct-count across 12 sets divided by sum of set sizes"
+  },
+  "no_aime24": {
+    "description": "12-macro without AIME24 (n=11)"
+  },
+  "no_gpqa_diamond": {
+    "description": "12-macro without GPQA-Diamond (n=11)"
+  },
+  "no_small_sets": {
+    "description": "12-macro without both AIME24 and GPQA-Diamond (n=10)"
+  }
+}
